@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-11-26T12:55:39-03:00",
- "arquivo_origem": "catalogo2611261207.xlsx",
- "total_produtos": 857,
+ "gerado_em": "2026-12-01T12:50:29-03:00",
+ "arquivo_origem": "catalogo0112261022.xlsx",
+ "total_produtos": 833,
  "produtos": [
   {
    "sku": "03SH8I01",
@@ -226,19 +226,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/2301951.jpg"
-  },
-  {
-   "sku": "2306302-1",
-   "sku_arquivo": "2306302-1",
-   "descricao": "2306302-1 BANDEJA DE VIDRO ESPELHADA 15CM",
-   "qtd_por_caixa": 144,
-   "grupo": "",
-   "subgrupo": "BANDEJAS",
-   "promocoes": [
-    "PROMO GERAL"
-   ],
-   "em_promocao": true,
-   "imagem": "images/2306302-1.jpg"
   },
   {
    "sku": "2306308-1",
@@ -672,28 +659,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/2405018.jpg"
-  },
-  {
-   "sku": "2406001",
-   "sku_arquivo": "2406001",
-   "descricao": "2406001 RECIPIENTE DECORATIVO DE VIDRO 30ML",
-   "qtd_por_caixa": 200,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/2406001.jpg"
-  },
-  {
-   "sku": "2406001-1",
-   "sku_arquivo": "2406001-1",
-   "descricao": "2406001-1 TAMPINHA DE PLASTICO",
-   "qtd_por_caixa": 2000,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/2406001-1.jpg"
   },
   {
    "sku": "2406009",
@@ -2192,17 +2157,6 @@
    "imagem": "images/BM0558.jpg"
   },
   {
-   "sku": "BM0625",
-   "sku_arquivo": "BM0625",
-   "descricao": "CD0625WCL JOGO DE CASTICAIS EM VIDRO C/3PCS",
-   "qtd_por_caixa": 12,
-   "grupo": "",
-   "subgrupo": "CASTICAIS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM0625.jpg"
-  },
-  {
    "sku": "BM0630",
    "sku_arquivo": "BM0630",
    "descricao": "CD0630GCL JOGO DE PORTA VELA EM VIDRO C/2PCS",
@@ -2348,17 +2302,6 @@
    "imagem": "images/BM1030.jpg"
   },
   {
-   "sku": "BM1073",
-   "sku_arquivo": "BM1073",
-   "descricao": "SD1073GCL SALADEIRA EM VIDRO 2 LITROS",
-   "qtd_por_caixa": 12,
-   "grupo": "",
-   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM1073.jpg"
-  },
-  {
    "sku": "BM1113",
    "sku_arquivo": "BM1113",
    "descricao": "PL1113GCL PRATO EM VIDRO 29CM",
@@ -2390,17 +2333,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM1147.jpg"
-  },
-  {
-   "sku": "BM1157",
-   "sku_arquivo": "BM1157",
-   "descricao": "SW1157GCL PRATO EM VIDRO 24CM",
-   "qtd_por_caixa": 12,
-   "grupo": "",
-   "subgrupo": "PRATOS E PETISQUEIRAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM1157.jpg"
   },
   {
    "sku": "BM1170",
@@ -2500,17 +2432,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM1256C_6.jpg"
-  },
-  {
-   "sku": "BM1281",
-   "sku_arquivo": "BM1281",
-   "descricao": "PN1281GCL TRAVESSA EM VIDRO 650ML",
-   "qtd_por_caixa": 16,
-   "grupo": "",
-   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM1281.jpg"
   },
   {
    "sku": "BM1292",
@@ -2922,17 +2843,6 @@
    "imagem": "images/BM7105.jpg"
   },
   {
-   "sku": "BM7110",
-   "sku_arquivo": "BM7110",
-   "descricao": "CB7110GCL BOMBONIERE EM VIDRO 350 ML",
-   "qtd_por_caixa": 16,
-   "grupo": "",
-   "subgrupo": "BOMBONIERIES",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM7110.jpg"
-  },
-  {
    "sku": "BM7116",
    "sku_arquivo": "BM7116",
    "descricao": "SR7116GCL BOMBONIERE EM VIDRO 250ML",
@@ -3232,17 +3142,6 @@
    "imagem": "images/BM7317.jpg"
   },
   {
-   "sku": "BM7331",
-   "sku_arquivo": "BM7331",
-   "descricao": "BL7331GCL BOWL EM VIDRO 1,9 LITROS",
-   "qtd_por_caixa": 8,
-   "grupo": "",
-   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM7331.jpg"
-  },
-  {
    "sku": "BM7332",
    "sku_arquivo": "BM7332",
    "descricao": "BL7332BCL BOWL EM VIDRO 200ML",
@@ -3320,17 +3219,6 @@
    "imagem": "images/BM7353.jpg"
   },
   {
-   "sku": "BM736",
-   "sku_arquivo": "BM736",
-   "descricao": "BL736BCL BOWL EM VIDRO 840 ML",
-   "qtd_por_caixa": 18,
-   "grupo": "",
-   "subgrupo": "POTES E MANTEIGUEIRAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM736.jpg"
-  },
-  {
    "sku": "BM737",
    "sku_arquivo": "BM737",
    "descricao": "BL0737BCL BOWL EM VIDRO 1500ML",
@@ -3406,17 +3294,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM7409.jpg"
-  },
-  {
-   "sku": "BM7410",
-   "sku_arquivo": "BM7410",
-   "descricao": "BL7410BCL BOWL EM VIDRO 900ML",
-   "qtd_por_caixa": 18,
-   "grupo": "",
-   "subgrupo": "POTES E MANTEIGUEIRAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM7410.jpg"
   },
   {
    "sku": "BM7427",
@@ -4907,30 +4784,6 @@
    "imagem": "images/F241219.jpg"
   },
   {
-   "sku": "F241226",
-   "sku_arquivo": "F241226",
-   "descricao": "F241226 RECIPIENTE DECORATIVO DE VIDRO 15ML",
-   "qtd_por_caixa": 420,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F241226.jpg"
-  },
-  {
-   "sku": "F241240",
-   "sku_arquivo": "F241240",
-   "descricao": "F241240 ARTIGO DECORATIVO DE VIDRO COM LED E BATERIA 5X10CM",
-   "qtd_por_caixa": 120,
-   "grupo": "",
-   "subgrupo": "VELAS",
-   "promocoes": [
-    "PROMO GERAL"
-   ],
-   "em_promocao": true,
-   "imagem": "images/F241240.jpg"
-  },
-  {
    "sku": "F241303",
    "sku_arquivo": "F241303",
    "descricao": "F241303 VASO CERAMICO DECORATIVO 7,5X6CM",
@@ -5443,15 +5296,15 @@
    "imagem": "images/F251210.jpg"
   },
   {
-   "sku": "F251214",
-   "sku_arquivo": "F251214",
-   "descricao": "F251214 VELA C/10 23G",
-   "qtd_por_caixa": 100,
+   "sku": "F251212",
+   "sku_arquivo": "F251212",
+   "descricao": "F251212 (SUB24) VELA LED DECORATIVA DE PLASTICO 3.6X7CM",
+   "qtd_por_caixa": 960,
    "grupo": "",
    "subgrupo": "VELAS",
    "promocoes": [],
    "em_promocao": false,
-   "imagem": "images/F251214.jpg"
+   "imagem": "images/F251212.jpg"
   },
   {
    "sku": "F251216",
@@ -6459,17 +6312,6 @@
    "imagem": "images/F261922.jpg"
   },
   {
-   "sku": "F261928",
-   "sku_arquivo": "F261928",
-   "descricao": "F261928 PORTA VELA DE VIDRO 4X6X5.5CM",
-   "qtd_por_caixa": 144,
-   "grupo": "",
-   "subgrupo": "CASTICAIS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F261928.jpg"
-  },
-  {
    "sku": "F261929",
    "sku_arquivo": "F261929",
    "descricao": "F261929 PORTA VELA DE VIDRO 4X6X5.5CM",
@@ -6556,28 +6398,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F261947.jpg"
-  },
-  {
-   "sku": "F261948",
-   "sku_arquivo": "F261948",
-   "descricao": "F261948 SACOLA PLASTICA 20X25X8CM",
-   "qtd_por_caixa": 600,
-   "grupo": "",
-   "subgrupo": "SACOLAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F261948.jpg"
-  },
-  {
-   "sku": "F261952",
-   "sku_arquivo": "F261952",
-   "descricao": "F261952 SACOLA PLASTICA 20X20X10CM",
-   "qtd_por_caixa": 600,
-   "grupo": "",
-   "subgrupo": "SACOLAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F261952.jpg"
   },
   {
    "sku": "F261953",
@@ -6685,17 +6505,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F261970.jpg"
-  },
-  {
-   "sku": "F261972",
-   "sku_arquivo": "F261972",
-   "descricao": "F261972 DISPENSER PARA DETERGENTE EM PLASTICO 14X9X11CM COM BUCHA",
-   "qtd_por_caixa": 100,
-   "grupo": "",
-   "subgrupo": "UTILIDADES",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F261972.jpg"
   },
   {
    "sku": "F261978",
@@ -6896,17 +6705,6 @@
    "imagem": "images/F262032.jpg"
   },
   {
-   "sku": "F262041",
-   "sku_arquivo": "F262041",
-   "descricao": "F262041 DEUS ARTIGO DECORATIVO DE MADEIRA 30X12CM DEUS",
-   "qtd_por_caixa": 144,
-   "grupo": "",
-   "subgrupo": "DECORACOES",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F262041.jpg"
-  },
-  {
    "sku": "F262044",
    "sku_arquivo": "F262044",
    "descricao": "F262044 SONHOS ARTIGO DECORATIVO DE MADEIRA 30X12CM SONHOS",
@@ -6916,17 +6714,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F262044.jpg"
-  },
-  {
-   "sku": "F262045",
-   "sku_arquivo": "F262045",
-   "descricao": "F262045 ARTIGO DECORATIVO DE MADEIRA 30X12CM JESUS",
-   "qtd_por_caixa": 144,
-   "grupo": "",
-   "subgrupo": "DECORACOES",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F262045.jpg"
   },
   {
    "sku": "F262047",
@@ -7681,17 +7468,6 @@
    "imagem": "images/GF5335.jpg"
   },
   {
-   "sku": "GF5346",
-   "sku_arquivo": "GF5346",
-   "descricao": "GF5346 (648) RECIPIENTE DECORATIVO DE VIDRO 50ML",
-   "qtd_por_caixa": 216,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/GF5346.jpg"
-  },
-  {
    "sku": "GF5360-1",
    "sku_arquivo": "GF5360-1",
    "descricao": "GF5360-1 FLACONETE DE VIDRO 10ML",
@@ -8233,17 +8009,6 @@
    "imagem": "images/GF5556.jpg"
   },
   {
-   "sku": "GF5558",
-   "sku_arquivo": "GF5558",
-   "descricao": "GF5558 ARTIGO DECORATIVO DE VIDRO 500ML ROSCA 28",
-   "qtd_por_caixa": 35,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/GF5558.jpg"
-  },
-  {
    "sku": "GF5569",
    "sku_arquivo": "GF5569",
    "descricao": "GF5569 RECIPIENTE DECORATIVO DE VIDRO 250ML ROSCA 28",
@@ -8684,17 +8449,6 @@
    "imagem": "images/GF5712.jpg"
   },
   {
-   "sku": "GF5715",
-   "sku_arquivo": "GF5715",
-   "descricao": "GF5715 RECIPIENTE DECORATIVO DE VIDRO 375ML",
-   "qtd_por_caixa": 48,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/GF5715.jpg"
-  },
-  {
    "sku": "GF5716",
    "sku_arquivo": "GF5716",
    "descricao": "GF5716 RECIPIENTE DECORATIVO DE VIDRO 375ML",
@@ -8959,17 +8713,6 @@
    "imagem": "images/GF5744.jpg"
   },
   {
-   "sku": "GF5747",
-   "sku_arquivo": "GF5747",
-   "descricao": "GF5747 RECIPIENTE DECORATIVO DE VIDRO 250ML",
-   "qtd_por_caixa": 35,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/GF5747.jpg"
-  },
-  {
    "sku": "GF5748",
    "sku_arquivo": "GF5748",
    "descricao": "GF5748 RECIPIENTE DECORATIVO DE VIDRO 500ML R28",
@@ -9012,17 +8755,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/GF5761.jpg"
-  },
-  {
-   "sku": "GF5764",
-   "sku_arquivo": "GF5764",
-   "descricao": "GF5764 RECIPIENTE DECORATIVO DE VIDRO 180ML R28",
-   "qtd_por_caixa": 40,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/GF5764.jpg"
   },
   {
    "sku": "GF5765",
