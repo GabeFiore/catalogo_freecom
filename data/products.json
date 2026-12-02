@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-01T12:50:29-03:00",
- "arquivo_origem": "catalogo0112261022.xlsx",
- "total_produtos": 833,
+ "gerado_em": "2026-12-02T12:32:44-03:00",
+ "arquivo_origem": "catalogo0212261034.xlsx",
+ "total_produtos": 828,
  "produtos": [
   {
    "sku": "03SH8I01",
@@ -738,17 +738,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/2407358.jpg"
-  },
-  {
-   "sku": "2407359",
-   "sku_arquivo": "2407359",
-   "descricao": "2407359 (SUB100) FLOR ARTIFICIAL DE PLASTICO 30CM",
-   "qtd_por_caixa": 400,
-   "grupo": "",
-   "subgrupo": "FLORES",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/2407359.jpg"
   },
   {
    "sku": "2407364",
@@ -1511,17 +1500,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/2510588.jpg"
-  },
-  {
-   "sku": "2510589",
-   "sku_arquivo": "2510589",
-   "descricao": "2510589 VASO DE VIDRO 10X9.5CM",
-   "qtd_por_caixa": 70,
-   "grupo": "",
-   "subgrupo": "VASOS DE VIDRO",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/2510589.jpg"
   },
   {
    "sku": "2601140",
@@ -2324,17 +2302,6 @@
    "imagem": "images/BM1115.jpg"
   },
   {
-   "sku": "BM1147",
-   "sku_arquivo": "BM1147",
-   "descricao": "PD1147GCL JOGO DE 5 PETISQUEIRA EM VIDRO 290/155/10ML",
-   "qtd_por_caixa": 6,
-   "grupo": "",
-   "subgrupo": "PRATOS E PETISQUEIRAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM1147.jpg"
-  },
-  {
    "sku": "BM1170",
    "sku_arquivo": "BM1170",
    "descricao": "BD1170GCL MANTEGUEIRA C/TAMPA EM VIDRO 360ML",
@@ -2542,17 +2509,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM1400.jpg"
-  },
-  {
-   "sku": "BM153",
-   "sku_arquivo": "BM153",
-   "descricao": "PD0153GCL JOGO DE 5 PETISQUEIRA  EM VIDRO 260ML E 420ML",
-   "qtd_por_caixa": 6,
-   "grupo": "",
-   "subgrupo": "PRATOS E PETISQUEIRAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM153.jpg"
   },
   {
    "sku": "BM1600GCL",
@@ -6494,17 +6450,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F261968.jpg"
-  },
-  {
-   "sku": "F261970",
-   "sku_arquivo": "F261970",
-   "descricao": "F261970 VARAL COM PRENDEDOR DE PLASTICO 11X35.8CM",
-   "qtd_por_caixa": 120,
-   "grupo": "",
-   "subgrupo": "UTILIDADES",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F261970.jpg"
   },
   {
    "sku": "F261978",
