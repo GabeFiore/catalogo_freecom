@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-02T12:32:44-03:00",
- "arquivo_origem": "catalogo0212261034.xlsx",
- "total_produtos": 828,
+ "gerado_em": "2026-12-07T15:12:52-03:00",
+ "arquivo_origem": "catalogo0712261443.xlsx",
+ "total_produtos": 849,
  "produtos": [
   {
    "sku": "03SH8I01",
@@ -659,6 +659,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/2405018.jpg"
+  },
+  {
+   "sku": "2406001",
+   "sku_arquivo": "2406001",
+   "descricao": "2406001 RECIPIENTE DECORATIVO DE VIDRO 30ML",
+   "qtd_por_caixa": 200,
+   "grupo": "",
+   "subgrupo": "ESSENCIAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/2406001.jpg"
   },
   {
    "sku": "2406009",
@@ -1425,6 +1436,17 @@
    "imagem": "images/2510577.jpg"
   },
   {
+   "sku": "2510578",
+   "sku_arquivo": "2510578",
+   "descricao": "2510578 VASO DE VIDRO 4.2X7.4X11CM",
+   "qtd_por_caixa": 105,
+   "grupo": "",
+   "subgrupo": "VASOS DE VIDRO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/2510578.jpg"
+  },
+  {
    "sku": "2510579",
    "sku_arquivo": "2510579",
    "descricao": "2510579 VASO DE VIDRO 4.2X7.4X11CM",
@@ -2091,17 +2113,6 @@
    "imagem": "images/49S59D21.jpg"
   },
   {
-   "sku": "BM0244",
-   "sku_arquivo": "BM0244",
-   "descricao": "SH0244GCL JOGO DE COPO DE VIDRO C/6PCS 70ML",
-   "qtd_por_caixa": 8,
-   "grupo": "",
-   "subgrupo": "COPOS XICARAS E TACAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM0244.jpg"
-  },
-  {
    "sku": "BM0305",
    "sku_arquivo": "BM0305",
    "descricao": "SE0305BCL JOGO BOWL EM VIDRO C/3PCS 1.8L / 1.4L / 700ML",
@@ -2388,17 +2399,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM1239.jpg"
-  },
-  {
-   "sku": "BM1256C/6",
-   "sku_arquivo": "BM1256C_6",
-   "descricao": "PL1256GCL JOGO DE PRATO EM VIDRO C/6PCS 180ML",
-   "qtd_por_caixa": 4,
-   "grupo": "",
-   "subgrupo": "PRATOS E PETISQUEIRAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM1256C_6.jpg"
   },
   {
    "sku": "BM1292",
@@ -2775,17 +2775,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM7088.jpg"
-  },
-  {
-   "sku": "BM7102",
-   "sku_arquivo": "BM7102",
-   "descricao": "BL7102GCL JOGO BOWL EM VIDRO C/6PC 250ML",
-   "qtd_por_caixa": 6,
-   "grupo": "",
-   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM7102.jpg"
   },
   {
    "sku": "BM7105",
@@ -3652,6 +3641,17 @@
    "imagem": "images/F161021.jpg"
   },
   {
+   "sku": "F161028",
+   "sku_arquivo": "F161028",
+   "descricao": "F161028 FLOR ARTIFICIAL EM TECIDO SINTETICO COM HASTE EM PLASTICO 53CM",
+   "qtd_por_caixa": 1200,
+   "grupo": "",
+   "subgrupo": "FLORES",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F161028.jpg"
+  },
+  {
    "sku": "F161061",
    "sku_arquivo": "F161061",
    "descricao": "F161061 PINCEL CULINARIO EM SILICONE COM CABO DE PLASTICO",
@@ -3915,6 +3915,28 @@
    "imagem": "images/F191929.jpg"
   },
   {
+   "sku": "F192714",
+   "sku_arquivo": "F192714",
+   "descricao": "F192714 VARETA BAMBOO DIFUSOR 20CM C/100 PCS",
+   "qtd_por_caixa": 200,
+   "grupo": "",
+   "subgrupo": "ESSENCIAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F192714.jpg"
+  },
+  {
+   "sku": "F192715",
+   "sku_arquivo": "F192715",
+   "descricao": "F192715 VARETA BAMBOO DIFUSOR 25CM C/100 PCS",
+   "qtd_por_caixa": 200,
+   "grupo": "",
+   "subgrupo": "ESSENCIAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F192715.jpg"
+  },
+  {
    "sku": "F193005",
    "sku_arquivo": "F193005",
    "descricao": "F193005 PORTAJOIAS EM VIDRO DECORATIVO 3,5X8CM",
@@ -4060,17 +4082,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F201701_3.jpg"
-  },
-  {
-   "sku": "F202601",
-   "sku_arquivo": "F202601",
-   "descricao": "F202601 ENFEITE CORDINHA DECORATIVA C/48 PCS 40CM",
-   "qtd_por_caixa": 60,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F202601.jpg"
   },
   {
    "sku": "F202605",
@@ -4962,17 +4973,6 @@
    "imagem": "images/F243060.jpg"
   },
   {
-   "sku": "F243061",
-   "sku_arquivo": "F243061",
-   "descricao": "F243061 RECIPIENTE DECORATIVO DE VIDRO 12ML",
-   "qtd_por_caixa": 600,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F243061.jpg"
-  },
-  {
    "sku": "F243062",
    "sku_arquivo": "F243062",
    "descricao": "F243062 RECIPIENTE DECORATIVO DE VIDRO 7ML",
@@ -5048,6 +5048,127 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F250827.jpg"
+  },
+  {
+   "sku": "F250901",
+   "sku_arquivo": "F250901",
+   "descricao": "F250901 PORTA RETRATO DE PLASTICO 4X6CM",
+   "qtd_por_caixa": 120,
+   "grupo": "",
+   "subgrupo": "PORTA RETRATO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250901.jpg"
+  },
+  {
+   "sku": "F250902",
+   "sku_arquivo": "F250902",
+   "descricao": "F250902 PORTA RETRATO DE PLASTICO 6X8CM",
+   "qtd_por_caixa": 96,
+   "grupo": "",
+   "subgrupo": "PORTA RETRATO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250902.jpg"
+  },
+  {
+   "sku": "F250903",
+   "sku_arquivo": "F250903",
+   "descricao": "F250903 PORTA RETRATO DE PLASTICO 4X6CM",
+   "qtd_por_caixa": 120,
+   "grupo": "",
+   "subgrupo": "PORTA RETRATO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250903.jpg"
+  },
+  {
+   "sku": "F250904",
+   "sku_arquivo": "F250904",
+   "descricao": "F250904 PORTA RETRATO DE PLASTICO 6X8CM",
+   "qtd_por_caixa": 96,
+   "grupo": "",
+   "subgrupo": "PORTA RETRATO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250904.jpg"
+  },
+  {
+   "sku": "F250905",
+   "sku_arquivo": "F250905",
+   "descricao": "F250905 PORTA RETRATO DE PLASTICO 4X6CM",
+   "qtd_por_caixa": 120,
+   "grupo": "",
+   "subgrupo": "PORTA RETRATO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250905.jpg"
+  },
+  {
+   "sku": "F250906",
+   "sku_arquivo": "F250906",
+   "descricao": "F250906 PORTA RETRATO DE PLASTICO 6X8CM",
+   "qtd_por_caixa": 96,
+   "grupo": "",
+   "subgrupo": "PORTA RETRATO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250906.jpg"
+  },
+  {
+   "sku": "F250907",
+   "sku_arquivo": "F250907",
+   "descricao": "F250907 PORTA RETRATO DE PLASTICO 4X6CM",
+   "qtd_por_caixa": 120,
+   "grupo": "",
+   "subgrupo": "PORTA RETRATO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250907.jpg"
+  },
+  {
+   "sku": "F250908",
+   "sku_arquivo": "F250908",
+   "descricao": "F250908 PORTA RETRATO DE PLASTICO 6X8CM",
+   "qtd_por_caixa": 96,
+   "grupo": "",
+   "subgrupo": "PORTA RETRATO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250908.jpg"
+  },
+  {
+   "sku": "F250910",
+   "sku_arquivo": "F250910",
+   "descricao": "F250910 PORTA RETRATO DE PLASTICO 6X8CM",
+   "qtd_por_caixa": 96,
+   "grupo": "",
+   "subgrupo": "PORTA RETRATO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250910.jpg"
+  },
+  {
+   "sku": "F250911",
+   "sku_arquivo": "F250911",
+   "descricao": "F250911 PORTA RETRATO DE PLASTICO 4X6CM",
+   "qtd_por_caixa": 120,
+   "grupo": "",
+   "subgrupo": "PORTA RETRATO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250911.jpg"
+  },
+  {
+   "sku": "F250912",
+   "sku_arquivo": "F250912",
+   "descricao": "F250912 PORTA RETRATO DE PLASTICO 6X8CM",
+   "qtd_por_caixa": 96,
+   "grupo": "",
+   "subgrupo": "PORTA RETRATO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250912.jpg"
   },
   {
    "sku": "F250920",
@@ -6650,6 +6771,28 @@
    "imagem": "images/F262032.jpg"
   },
   {
+   "sku": "F262042",
+   "sku_arquivo": "F262042",
+   "descricao": "F262042 ARTIGO DECORATIVO DE MADEIRA AMOR 30X12CM",
+   "qtd_por_caixa": 144,
+   "grupo": "",
+   "subgrupo": "DECORACOES",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F262042.jpg"
+  },
+  {
+   "sku": "F262043",
+   "sku_arquivo": "F262043",
+   "descricao": "F262043 ARTIGO DECORATIVO DE MADEIRA GRATIDAO 30X12CM",
+   "qtd_por_caixa": 144,
+   "grupo": "",
+   "subgrupo": "DECORACOES",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F262043.jpg"
+  },
+  {
    "sku": "F262044",
    "sku_arquivo": "F262044",
    "descricao": "F262044 SONHOS ARTIGO DECORATIVO DE MADEIRA 30X12CM SONHOS",
@@ -6681,6 +6824,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F262049.jpg"
+  },
+  {
+   "sku": "F262050",
+   "sku_arquivo": "F262050",
+   "descricao": "F262050 ARTIGO DECORATIVO DE MADEIRA 24X16CM SORTIDOS",
+   "qtd_por_caixa": 144,
+   "grupo": "",
+   "subgrupo": "DECORACOES",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F262050.jpg"
   },
   {
    "sku": "F262132",
@@ -6901,6 +7055,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F262171.jpg"
+  },
+  {
+   "sku": "F262172",
+   "sku_arquivo": "F262172",
+   "descricao": "F262172 CESTO DE BAMBU PARA ROUPA 40X30X50CM",
+   "qtd_por_caixa": 18,
+   "grupo": "",
+   "subgrupo": "UTILIDADES",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F262172.jpg"
   },
   {
    "sku": "F262174",
@@ -7165,6 +7330,28 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/GF4028-2.jpg"
+  },
+  {
+   "sku": "GF5050",
+   "sku_arquivo": "GF5050",
+   "descricao": "GF5050 RECIPIENTE DECORATIVO DE VIDRO 100ML ROSCA 28",
+   "qtd_por_caixa": 70,
+   "grupo": "",
+   "subgrupo": "ESSENCIAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/GF5050.jpg"
+  },
+  {
+   "sku": "GF5065",
+   "sku_arquivo": "GF5065",
+   "descricao": "GF5065 RECIPIENTE DECORATIVO DE VIDRO 100ML",
+   "qtd_por_caixa": 70,
+   "grupo": "",
+   "subgrupo": "ESSENCIAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/GF5065.jpg"
   },
   {
    "sku": "GF5088",
@@ -7488,6 +7675,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/GF5385.jpg"
+  },
+  {
+   "sku": "GF5426",
+   "sku_arquivo": "GF5426",
+   "descricao": "GF5426 ARTIGO DECORATIVO DE VIDRO 100ML ROSCA 28",
+   "qtd_por_caixa": 72,
+   "grupo": "",
+   "subgrupo": "ESSENCIAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/GF5426.jpg"
   },
   {
    "sku": "GF5427",
@@ -7965,6 +8163,17 @@
    "imagem": "images/GF5569.jpg"
   },
   {
+   "sku": "GF5570",
+   "sku_arquivo": "GF5570",
+   "descricao": "GF5570 PORTA PERFUME DE PLASTICO 5ML",
+   "qtd_por_caixa": 1000,
+   "grupo": "",
+   "subgrupo": "ESSENCIAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/GF5570.jpg"
+  },
+  {
    "sku": "GF5574B",
    "sku_arquivo": "GF5574B",
    "descricao": "GF5574B VALVULA SPRAY PRETA ROSCA 13",
@@ -8238,6 +8447,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/GF5678.jpg"
+  },
+  {
+   "sku": "GF5679",
+   "sku_arquivo": "GF5679",
+   "descricao": "GF5679 POTE DE VIDRO 6.5X6CM 140ML",
+   "qtd_por_caixa": 200,
+   "grupo": "",
+   "subgrupo": "POTES E MANTEIGUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/GF5679.jpg"
   },
   {
    "sku": "GF5681",
@@ -8898,6 +9118,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/GF5791.jpg"
+  },
+  {
+   "sku": "GF5792",
+   "sku_arquivo": "GF5792",
+   "descricao": "GF5792 PORTA PERFUME DE PLASTICO 5ML",
+   "qtd_por_caixa": 1000,
+   "grupo": "",
+   "subgrupo": "ESSENCIAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/GF5792.jpg"
   },
   {
    "sku": "GF5793",

@@ -465,6 +465,7 @@
   const UNKNOWN_BOX = "Unidades por caixa a confirmar";
   const PRICE_ONLY = "Consulta de preço sem quantidade definida";
   const WITHOUT_QUANTITY = "Incluir sem quantidade";
+  const COPY_ICON = `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="7" width="13" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-3"/></svg>`;
   const quote = loadQuote();
   let toastTimer;
 
@@ -606,19 +607,21 @@
     const hasQuantity = entry.quantity !== null;
     return `
       <div class="quote-editor" id="${id}-editor">
-        ${packagingPicker(entry, sub, id)}
-        <div class="quantity-fields"${hasQuantity ? "" : " hidden"}>
-          <label class="quantity-label" for="${id}">Quantidade de caixas</label>
-          <div class="quantity-stepper">
-            <button type="button" data-step="-1" aria-label="Diminuir quantidade do SKU ${escapeHtml(entry.sku)}">−</button>
-            <input id="${id}" type="text" inputmode="numeric" autocomplete="off" spellcheck="false"
-              aria-describedby="${id}-hint" value="${entry.quantity ?? 1}">
-            <button type="button" data-step="1" aria-label="Aumentar quantidade do SKU ${escapeHtml(entry.sku)}">+</button>
+        <div class="quote-editor-fields">
+          ${packagingPicker(entry, sub, id)}
+          <div class="quantity-fields"${hasQuantity ? "" : " hidden"}>
+            <label class="quantity-label" for="${id}">Quantidade de caixas</label>
+            <div class="quantity-stepper">
+              <button type="button" data-step="-1" aria-label="Diminuir quantidade do produto ${escapeHtml(entry.sku)}">−</button>
+              <input id="${id}" type="text" inputmode="numeric" autocomplete="off" spellcheck="false"
+                aria-describedby="${id}-hint" value="${entry.quantity ?? 1}">
+              <button type="button" data-step="1" aria-label="Aumentar quantidade do produto ${escapeHtml(entry.sku)}">+</button>
+            </div>
           </div>
+          <p class="quote-hint" id="${id}-hint" role="status"></p>
         </div>
-        <p class="quote-hint" id="${id}-hint" role="status"></p>
         <label class="quote-mode">
-          <input type="checkbox"${hasQuantity ? "" : " checked"} aria-label="${WITHOUT_QUANTITY} para o SKU ${escapeHtml(entry.sku)}">
+          <input type="checkbox"${hasQuantity ? "" : " checked"} aria-label="${WITHOUT_QUANTITY} para o produto ${escapeHtml(entry.sku)}">
           <span>${WITHOUT_QUANTITY}</span>
         </label>
       </div>`;
@@ -654,7 +657,8 @@
           ? totalUnits(units, quantity)
           : packagingDetails(product, pack, sub, subUnits);
       }
-      label.textContent = pack === "sub" ? "Quantidade de subcaixas" : "Quantidade de caixas";
+      const kind = pack === "sub" ? "Subcaixas" : "Caixas";
+      label.textContent = live ? kind : `Quantidade de ${kind.toLowerCase()}`;
       fields.hidden = priceOnly.checked;
       minus.disabled = quantity === null || quantity <= 1;
       plus.disabled = quantity === Number.MAX_SAFE_INTEGER;
@@ -705,7 +709,7 @@
       }
       if (pack === "sub" && !positiveInteger(product.qtd_por_caixa)) summary += ` · ${UNKNOWN_BOX}`;
       const name = nameWithoutLeadingSku(product);
-      return `${index + 1}. SKU ${entry.sku} · ${name}\n   ${summary}`;
+      return `${index + 1}. ${entry.sku} · ${name}\n   ${summary}`;
     });
     return [
       "Olá! Gostaria de solicitar uma cotação para os seguintes produtos do catálogo Freecom:",
@@ -774,7 +778,7 @@
           <h2 id="modal-title">Minha cotação</h2>
           <div class="quote-overview">
             <p class="quote-count"></p>
-            <button class="quote-clear" type="button" aria-expanded="false" aria-controls="quote-clear-confirm" hidden>Limpar cotação</button>
+            <button class="quote-clear" type="button" aria-expanded="false" aria-controls="quote-clear-confirm" hidden><span>Limpar cotação</span></button>
             <div class="quote-clear-confirm" id="quote-clear-confirm" role="group" aria-labelledby="quote-clear-question" hidden>
               <p id="quote-clear-question">Limpar tudo?</p>
               <div class="quote-clear-actions">
@@ -809,12 +813,12 @@
           </div>
         </div>
         <div class="modal-actions">
-          <button class="copy-btn" type="button">Copiar lista</button>
           <button class="primary-btn quote-request" type="button" aria-expanded="false" aria-controls="quote-contact-picker">
-            <img src="assets/img/whatsapp-glyph-white.svg" alt="" width="17" height="17">
+            <img src="assets/img/whatsapp-glyph-white.svg" alt="" width="22" height="22">
             Pedir cotação
           </button>
           <button class="primary-btn quote-contact-back" type="button" hidden>Voltar</button>
+          <button class="copy-btn" type="button">${COPY_ICON} Copiar lista</button>
         </div>
       </div>`;
     const list = el.modalBody.querySelector(".quote-items");
@@ -931,11 +935,14 @@
       item.innerHTML = `
         <div class="quote-item-head">
           <div class="quote-photo"></div>
-          <div>
-            <span class="quote-sku">${escapeHtml(entry.sku)}</span>
+          <div class="quote-identity">
             ${name && name !== entry.sku ? `<h3>${escapeHtml(name)}</h3>` : ""}
+            <span class="quote-sku">${escapeHtml(entry.sku)}</span>
           </div>
         </div>
+        <button class="quote-remove" type="button" aria-label="Remover produto ${escapeHtml(entry.sku)}" title="Remover da cotação">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 6.5h17M9 6.5v-2A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.5v2M6 6.5l.9 13a1.5 1.5 0 0 0 1.5 1.5h7.2a1.5 1.5 0 0 0 1.5-1.5l.9-13M10 10v7M14 10v7"/></svg>
+        </button>
         ${product ? `
           <div class="quote-item-summary" hidden>
             <p class="quote-item-summary-text"></p>
@@ -946,8 +953,7 @@
           <p class="quote-hint${missing ? " is-error" : ""}">
             ${missing ? "Produto fora do catálogo · " : ""}
             ${entry.quantity === null ? PRICE_ONLY : packagingLabel(entry.packaging, entry.quantity)}
-          </p>`}
-        <button class="quote-remove" type="button" aria-label="Remover SKU ${escapeHtml(entry.sku)}">Remover</button>`;
+          </p>`}`;
       if (product) addProductPhoto(item.querySelector(".quote-photo"), product, true);
       const editor = item.querySelector(".quote-editor");
       if (editor) {
@@ -1019,39 +1025,49 @@
     const entry = saved || { sku, packaging: "box", quantity: 1 };
     const promotions = getPromocoes(product);
     const sub = subPackaging(product);
+    const category = pretty(product.subgrupo || product.grupo || "");
     const promotionTag = promotions.length
       ? `<span class="promo-tag">${escapeHtml(promotions.join(" · "))}</span>`
       : "";
+    const badges = `
+      <div class="product-badges">
+        ${category ? `<span class="product-category">${escapeHtml(category)}</span>` : ""}
+        <span class="modal-sku">${escapeHtml(sku)}</span>
+        ${promotionTag}
+      </div>`;
     const subFact = sub
       ? `<div><strong>Subcaixa</strong><span>${escapeHtml(packagingDetails(product, "sub", sub, sub.sizes.length === 1 ? sub.sizes[0] : null))}</span></div>`
       : "";
     el.modalBody.className = "modal modal-product";
     el.modalBody.innerHTML = `
       <div class="modal-head">
-        <div class="product-badges">
-          <span class="modal-sku">${escapeHtml(product.sku)}</span>
-          ${promotionTag}
-        </div>
+        ${badges}
         <button class="modal-close" type="button" aria-label="Fechar">&times;</button>
       </div>
-      <div class="modal-scroll product-scroll">
-        <div class="modal-img"></div>
-        <div class="modal-info">
+      <div class="product-layout">
+        <div class="modal-scroll product-scroll">
+          <div class="modal-img"></div>
           <div class="product-description">
-            <div class="modal-breadcrumb">${escapeHtml([product.grupo, product.subgrupo].filter(Boolean).join(" · "))}</div>
-            <h2 id="modal-title">${escapeHtml(nameWithoutLeadingSku(product))}</h2>
+            ${badges}
+            <h2 class="product-title" id="modal-title">${escapeHtml(nameWithoutLeadingSku(product))}</h2>
           </div>
-          <div class="modal-facts">
-            <div><strong>Venda por caixa fechada</strong><span>${packagingDetails(product, "box", sub)}</span></div>
-            ${subFact}
+          <div class="product-options">
+            <div class="modal-facts">
+              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="m16 2 13 7v14l-13 7-13-7V9zM3 9l13 7 13-7M16 16v14M9 6l13 7v5"/></svg>
+              <div class="product-packaging">
+                <div><strong>Venda por caixa fechada</strong><span>${escapeHtml(packagingDetails(product, "box", sub))}</span></div>
+                ${subFact}
+              </div>
+            </div>
+            ${quoteEditor(entry, sub, "product-amount")}
           </div>
-          ${quoteEditor(entry, sub, "product-amount")}
         </div>
-      </div>
-      <div class="modal-footer product-footer">
-        <div class="modal-actions">
-          <button class="copy-btn" id="copy-sku-btn" type="button">Copiar código</button>
+        <div class="product-footer">
           <button class="primary-btn" type="button">${saved ? "Atualizar cotação" : "Adicionar à cotação"}</button>
+          <button class="copy-btn" id="copy-sku-btn" type="button">
+            ${COPY_ICON}
+            <span>Copiar código</span>
+          </button>
         </div>
       </div>`;
     addProductPhoto(el.modalBody.querySelector(".modal-img"), product);
@@ -1068,17 +1084,18 @@
       if (event.key === "Enter") editor.submit();
     });
     const copy = el.modalBody.querySelector("#copy-sku-btn");
+    const copyLabel = copy.querySelector("span");
     copy.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(sku);
-        copy.textContent = "Copiado!";
+        copyLabel.textContent = "Copiado!";
         copy.classList.add("copied");
         setTimeout(() => {
-          copy.textContent = "Copiar código";
+          copyLabel.textContent = "Copiar código";
           copy.classList.remove("copied");
         }, 1400);
       } catch (_) {
-        copy.textContent = "Selecione o código";
+        copyLabel.textContent = "Selecione o código";
       }
     });
     showModal(trigger);
