@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-07T15:12:52-03:00",
- "arquivo_origem": "catalogo0712261443.xlsx",
- "total_produtos": 849,
+ "gerado_em": "2026-12-14T10:54:17-03:00",
+ "arquivo_origem": "catalogo1412261037.xlsx",
+ "total_produtos": 910,
  "produtos": [
   {
    "sku": "03SH8I01",
@@ -171,17 +171,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/2109088.jpg"
-  },
-  {
-   "sku": "2112340",
-   "sku_arquivo": "2112340",
-   "descricao": "2112340 VASO DE VIDRO DECORATIVO 10X15CM",
-   "qtd_por_caixa": 48,
-   "grupo": "",
-   "subgrupo": "VASOS DE VIDRO",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/2112340.jpg"
   },
   {
    "sku": "2202139-1",
@@ -1436,17 +1425,6 @@
    "imagem": "images/2510577.jpg"
   },
   {
-   "sku": "2510578",
-   "sku_arquivo": "2510578",
-   "descricao": "2510578 VASO DE VIDRO 4.2X7.4X11CM",
-   "qtd_por_caixa": 105,
-   "grupo": "",
-   "subgrupo": "VASOS DE VIDRO",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/2510578.jpg"
-  },
-  {
    "sku": "2510579",
    "sku_arquivo": "2510579",
    "descricao": "2510579 VASO DE VIDRO 4.2X7.4X11CM",
@@ -2113,6 +2091,17 @@
    "imagem": "images/49S59D21.jpg"
   },
   {
+   "sku": "BM0279",
+   "sku_arquivo": "BM0279",
+   "descricao": "TG0279GCL JOGO DE XICARAS EM VIDRO C/6PCS 75ML",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM0279.jpg"
+  },
+  {
    "sku": "BM0305",
    "sku_arquivo": "BM0305",
    "descricao": "SE0305BCL JOGO BOWL EM VIDRO C/3PCS 1.8L / 1.4L / 700ML",
@@ -2133,6 +2122,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM0318.jpg"
+  },
+  {
+   "sku": "BM0395",
+   "sku_arquivo": "BM0395",
+   "descricao": "LS0395WCL SET DE GARRAFA DE VIDRO 1,3LTS C/3 COPOS 260ML",
+   "qtd_por_caixa": 8,
+   "grupo": "",
+   "subgrupo": "JARRAS E GARRAFAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM0395.jpg"
   },
   {
    "sku": "BM0558",
@@ -2201,6 +2201,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM0850.jpg"
+  },
+  {
+   "sku": "BM0863",
+   "sku_arquivo": "BM0863",
+   "descricao": "BT0863BCL GARRAFA EM VIDRO 1LITRO",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "JARRAS E GARRAFAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM0863.jpg"
   },
   {
    "sku": "BM0866",
@@ -2291,6 +2302,72 @@
    "imagem": "images/BM1030.jpg"
   },
   {
+   "sku": "BM1038",
+   "sku_arquivo": "BM1038",
+   "descricao": "PN1038GCL RECIPIENTE OVAL EM VIDRO 520ML",
+   "qtd_por_caixa": 18,
+   "grupo": "",
+   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1038.jpg"
+  },
+  {
+   "sku": "BM1039",
+   "sku_arquivo": "BM1039",
+   "descricao": "PN1039GCL PRATO OVAL EM VIDRO 28X15,5X4CM",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1039.jpg"
+  },
+  {
+   "sku": "BM1057",
+   "sku_arquivo": "BM1057",
+   "descricao": "DT1057GCL JOGO DE PRATOS SOBREMESA EM VIDRO C/6PCS 260 ML",
+   "qtd_por_caixa": 4,
+   "grupo": "",
+   "subgrupo": "PRATOS E PETISQUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1057.jpg"
+  },
+  {
+   "sku": "BM1065",
+   "sku_arquivo": "BM1065",
+   "descricao": "PD1065GCL PRATO OVAL EM VIDRO 28 CM",
+   "qtd_por_caixa": 10,
+   "grupo": "",
+   "subgrupo": "PRATOS E PETISQUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1065.jpg"
+  },
+  {
+   "sku": "BM1077",
+   "sku_arquivo": "BM1077",
+   "descricao": "PL1077GCL PRATO OVAL EM VIDRO 39X13,5CM",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "PRATOS E PETISQUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1077.jpg"
+  },
+  {
+   "sku": "BM1085",
+   "sku_arquivo": "BM1085",
+   "descricao": "PN1085GCL TRAVESSA EM VIDRO 650ML",
+   "qtd_por_caixa": 16,
+   "grupo": "",
+   "subgrupo": "PRATOS E PETISQUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1085.jpg"
+  },
+  {
    "sku": "BM1113",
    "sku_arquivo": "BM1113",
    "descricao": "PL1113GCL PRATO EM VIDRO 29CM",
@@ -2313,15 +2390,39 @@
    "imagem": "images/BM1115.jpg"
   },
   {
+   "sku": "BM1160",
+   "sku_arquivo": "BM1160",
+   "descricao": "PL1160GCL PRATO EM VIDRO 660ML 29X16CM",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "PRATOS E PETISQUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1160.jpg"
+  },
+  {
    "sku": "BM1170",
    "sku_arquivo": "BM1170",
    "descricao": "BD1170GCL MANTEGUEIRA C/TAMPA EM VIDRO 360ML",
    "qtd_por_caixa": 12,
    "grupo": "",
    "subgrupo": "POTES E MANTEIGUEIRAS",
+   "promocoes": [
+    "PROMO GERAL"
+   ],
+   "em_promocao": true,
+   "imagem": "images/BM1170.jpg"
+  },
+  {
+   "sku": "BM1171",
+   "sku_arquivo": "BM1171",
+   "descricao": "PD1171GCL PETISQUEIRA EM VIDRO 233ML",
+   "qtd_por_caixa": 24,
+   "grupo": "",
+   "subgrupo": "PRATOS E PETISQUEIRAS",
    "promocoes": [],
    "em_promocao": false,
-   "imagem": "images/BM1170.jpg"
+   "imagem": "images/BM1171.jpg"
   },
   {
    "sku": "BM1173",
@@ -2346,6 +2447,17 @@
    "imagem": "images/BM1179_186.jpg"
   },
   {
+   "sku": "BM1183",
+   "sku_arquivo": "BM1183",
+   "descricao": "PL1183GCL PRATO OVAL EM VIDRO 29X17CM",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "PRATOS E PETISQUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1183.jpg"
+  },
+  {
    "sku": "BM1191",
    "sku_arquivo": "BM1191",
    "descricao": "PD1191GCL PETISQUEIRA EM VIDRO 400ML",
@@ -2357,6 +2469,17 @@
    "imagem": "images/BM1191.jpg"
   },
   {
+   "sku": "BM1195",
+   "sku_arquivo": "BM1195",
+   "descricao": "BD1195GCL MANTEGUEIRA EM VIDRO 14,5X10CM",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "POTES E MANTEIGUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1195.jpg"
+  },
+  {
    "sku": "BM1201",
    "sku_arquivo": "BM1201",
    "descricao": "BD1201GCL MANTEGUEIRA DE VIDRO 330ML",
@@ -2366,6 +2489,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM1201.jpg"
+  },
+  {
+   "sku": "BM1203",
+   "sku_arquivo": "BM1203",
+   "descricao": "PN1203GCL SALADEIRA EM VIDRO 765ML",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1203.jpg"
   },
   {
    "sku": "BM1215",
@@ -2390,6 +2524,17 @@
    "imagem": "images/BM1229.jpg"
   },
   {
+   "sku": "BM1236",
+   "sku_arquivo": "BM1236",
+   "descricao": "PN1236GCL TRAVESSA DE VIDRO 3LTS",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1236.jpg"
+  },
+  {
    "sku": "BM1239",
    "sku_arquivo": "BM1239",
    "descricao": "PN1239GCL TRAVESSA EM VIDRO 750ML",
@@ -2399,6 +2544,116 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM1239.jpg"
+  },
+  {
+   "sku": "BM1240",
+   "sku_arquivo": "BM1240",
+   "descricao": "PL1240GCL PRATO DE VIDRO 1,7LTS 27CM",
+   "qtd_por_caixa": 10,
+   "grupo": "",
+   "subgrupo": "PRATOS E PETISQUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1240.jpg"
+  },
+  {
+   "sku": "BM1243",
+   "sku_arquivo": "BM1243",
+   "descricao": "PN1243BCL POTE EM VIDRO 665ML",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "POTES E MANTEIGUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1243.jpg"
+  },
+  {
+   "sku": "BM126",
+   "sku_arquivo": "BM126",
+   "descricao": "BD0126GCL RECIPIENTE PARA MANTEIGA C/2PC 125ML",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "POTES E MANTEIGUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM126.jpg"
+  },
+  {
+   "sku": "BM1274",
+   "sku_arquivo": "BM1274",
+   "descricao": "PN1274GCL SALADEIRA DE VIDRO 2LTS",
+   "qtd_por_caixa": 8,
+   "grupo": "",
+   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1274.jpg"
+  },
+  {
+   "sku": "BM1275",
+   "sku_arquivo": "BM1275",
+   "descricao": "PN1275GCL TRAVESSA DE VIDRO 600ML",
+   "qtd_por_caixa": 16,
+   "grupo": "",
+   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1275.jpg"
+  },
+  {
+   "sku": "BM1277",
+   "sku_arquivo": "BM1277",
+   "descricao": "TY1277GCL TRAVESSA DE VIDRO 550ML 27.5X18.5CM",
+   "qtd_por_caixa": 10,
+   "grupo": "",
+   "subgrupo": "PRATOS E PETISQUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1277.jpg"
+  },
+  {
+   "sku": "BM1278",
+   "sku_arquivo": "BM1278",
+   "descricao": "PD1278GCL PETISQUEIRA EM VIDRO 140/70ML",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "PRATOS E PETISQUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1278.jpg"
+  },
+  {
+   "sku": "BM1279",
+   "sku_arquivo": "BM1279",
+   "descricao": "PD1279GCL PRATO COM 3 DIVISORIAS EM VIDRO 340ML",
+   "qtd_por_caixa": 18,
+   "grupo": "",
+   "subgrupo": "PRATOS E PETISQUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1279.jpg"
+  },
+  {
+   "sku": "BM1282",
+   "sku_arquivo": "BM1282",
+   "descricao": "PN1282GCL TRAVESSA EM VIDRO 600ML",
+   "qtd_por_caixa": 16,
+   "grupo": "",
+   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1282.jpg"
+  },
+  {
+   "sku": "BM1283",
+   "sku_arquivo": "BM1283",
+   "descricao": "PN1283GCL TRAVESSA EM VIDRO 1200ML",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM1283.jpg"
   },
   {
    "sku": "BM1292",
@@ -2533,17 +2788,6 @@
    "imagem": "images/BM2003.jpg"
   },
   {
-   "sku": "BM2004",
-   "sku_arquivo": "BM2004",
-   "descricao": "SH2004GCL JOGO DE MINI TACA 50 ML C/6PC",
-   "qtd_por_caixa": 12,
-   "grupo": "",
-   "subgrupo": "COPOS XICARAS E TACAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM2004.jpg"
-  },
-  {
    "sku": "BM2019",
    "sku_arquivo": "BM2019",
    "descricao": "SH2019GCL JOGO DE COPO EM VIDRO C/6PCS 42ML",
@@ -2553,6 +2797,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM2019.jpg"
+  },
+  {
+   "sku": "BM237",
+   "sku_arquivo": "BM237",
+   "descricao": "BM237 JOGO DE COPOS EM VIDRO C/ 6PC 70ML",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM237.jpg"
   },
   {
    "sku": "BM244",
@@ -2632,6 +2887,28 @@
    "imagem": "images/BM318.jpg"
   },
   {
+   "sku": "BM338",
+   "sku_arquivo": "BM338",
+   "descricao": "TS0338GCL JOGO DE XICARA DE CHA EM VIDRO C/PIRES 165ML C/6PCS",
+   "qtd_por_caixa": 4,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM338.jpg"
+  },
+  {
+   "sku": "BM5065",
+   "sku_arquivo": "BM5065",
+   "descricao": "TR5065GCL JOGO DE COPOS EM VIDRO 300ML C/6 PCS",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM5065.jpg"
+  },
+  {
    "sku": "BM5107",
    "sku_arquivo": "BM5107",
    "descricao": "TR5107GCL JOGO DE COPO EM VIDRO C/6PCS 300ML",
@@ -2663,6 +2940,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM5162.jpg"
+  },
+  {
+   "sku": "BM517AVU",
+   "sku_arquivo": "BM517AVU",
+   "descricao": "TR0517BCL AVU COPO EM VIDRO 215ML",
+   "qtd_por_caixa": 48,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM517AVU.jpg"
   },
   {
    "sku": "BM5203",
@@ -2698,6 +2986,28 @@
    ],
    "em_promocao": true,
    "imagem": "images/BM5219.jpg"
+  },
+  {
+   "sku": "BM609",
+   "sku_arquivo": "BM609",
+   "descricao": "BM609 SET DE CINZEIROS EM VIDRO C/2PCS",
+   "qtd_por_caixa": 18,
+   "grupo": "",
+   "subgrupo": "SALEIROS AZEITEIROS PORTA TALHERES E CINZEIROS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM609.jpg"
+  },
+  {
+   "sku": "BM611",
+   "sku_arquivo": "BM611",
+   "descricao": "AT0611GCL CINZEIRO EM VIDRO 13X3CM",
+   "qtd_por_caixa": 24,
+   "grupo": "",
+   "subgrupo": "SALEIROS AZEITEIROS PORTA TALHERES E CINZEIROS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM611.jpg"
   },
   {
    "sku": "BM7009",
@@ -2777,6 +3087,17 @@
    "imagem": "images/BM7088.jpg"
   },
   {
+   "sku": "BM7097",
+   "sku_arquivo": "BM7097",
+   "descricao": "BB7097GCL JOGO BOWL EM VIDRO C/2 16CM",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM7097.jpg"
+  },
+  {
    "sku": "BM7105",
    "sku_arquivo": "BM7105",
    "descricao": "BL7105 JOGO BOWL EM VIDRO C/6PCS 140ML",
@@ -2834,6 +3155,28 @@
    "imagem": "images/BM7155.jpg"
   },
   {
+   "sku": "BM7160",
+   "sku_arquivo": "BM7160",
+   "descricao": "BM7160 JOGO TACA DE SOBREMESA EM VIDRO 150ML C/6 PCS",
+   "qtd_por_caixa": 4,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM7160.jpg"
+  },
+  {
+   "sku": "BM7162",
+   "sku_arquivo": "BM7162",
+   "descricao": "BL7162GCL JOGO BOWL DE VIDRO 220ML C/6PCS",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM7162.jpg"
+  },
+  {
    "sku": "BM7164",
    "sku_arquivo": "BM7164",
    "descricao": "IC7164GCL JOGO TACA P/SORVETE EM VIDRO 290ML C/6PCS",
@@ -2854,6 +3197,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM717.jpg"
+  },
+  {
+   "sku": "BM7174",
+   "sku_arquivo": "BM7174",
+   "descricao": "BL7174GCL JOGO BOWL EM VIDRO 220ML C/6 PCS",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM7174.jpg"
   },
   {
    "sku": "BM719",
@@ -3098,6 +3452,17 @@
    "imagem": "images/BM7332.jpg"
   },
   {
+   "sku": "BM7333",
+   "sku_arquivo": "BM7333",
+   "descricao": "SR7333GCL BOMBONIERIE EM VIDRO 200ML",
+   "qtd_por_caixa": 24,
+   "grupo": "",
+   "subgrupo": "BOMBONIERIES",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM7333.jpg"
+  },
+  {
    "sku": "BM7334",
    "sku_arquivo": "BM7334",
    "descricao": "BL7334GCL JOGO DE BOWL EM VIDRO C/6PCS 190ML",
@@ -3107,17 +3472,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM7334.jpg"
-  },
-  {
-   "sku": "BM7336",
-   "sku_arquivo": "BM7336",
-   "descricao": "BL7336GCL FRUTEIRA EM VIDRO COM PE  2 LITROS",
-   "qtd_por_caixa": 4,
-   "grupo": "",
-   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/BM7336.jpg"
   },
   {
    "sku": "BM7340GCL",
@@ -3230,6 +3584,17 @@
    "imagem": "images/BM7378.jpg"
   },
   {
+   "sku": "BM7398",
+   "sku_arquivo": "BM7398",
+   "descricao": "BL7398BCL BOWL EM VIDRO 600ML",
+   "qtd_por_caixa": 24,
+   "grupo": "",
+   "subgrupo": "POTES E MANTEIGUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM7398.jpg"
+  },
+  {
    "sku": "BM7409",
    "sku_arquivo": "BM7409",
    "descricao": "BL7409GCL JOGO DE BOWL EM VIDRO C/6PCS 180ML",
@@ -3239,6 +3604,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM7409.jpg"
+  },
+  {
+   "sku": "BM7410",
+   "sku_arquivo": "BM7410",
+   "descricao": "BL7410BCL BOWL EM VIDRO 900ML",
+   "qtd_por_caixa": 18,
+   "grupo": "",
+   "subgrupo": "POTES E MANTEIGUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM7410.jpg"
   },
   {
    "sku": "BM7427",
@@ -3355,6 +3731,17 @@
    "imagem": "images/BM782AVU.jpg"
   },
   {
+   "sku": "BM8053",
+   "sku_arquivo": "BM8053",
+   "descricao": "FBL8053BCL VASO DE VIDRO DECORATIVO 1 LITRO",
+   "qtd_por_caixa": 24,
+   "grupo": "",
+   "subgrupo": "VASOS DE VIDRO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM8053.jpg"
+  },
+  {
    "sku": "BM8057",
    "sku_arquivo": "BM8057",
    "descricao": "JU8057GCL GARRAFA DE VIDRO 1 LITRO",
@@ -3366,6 +3753,17 @@
    "imagem": "images/BM8057.jpg"
   },
   {
+   "sku": "BM8300",
+   "sku_arquivo": "BM8300",
+   "descricao": "SB8300GCL JOGO DE MOLHEIRA EM VIDRO C/2PCS 110ML",
+   "qtd_por_caixa": 24,
+   "grupo": "",
+   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM8300.jpg"
+  },
+  {
    "sku": "BM873",
    "sku_arquivo": "BM873",
    "descricao": "WG0873GCL JOGO DE TACA EM VIDRO 255ML C/6 PCS",
@@ -3375,6 +3773,28 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM873.jpg"
+  },
+  {
+   "sku": "BM888",
+   "sku_arquivo": "BM888",
+   "descricao": "WG0888GCL JOGO TACA EM VIDRO 125ML C/6 PCS",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM888.jpg"
+  },
+  {
+   "sku": "BM8977",
+   "sku_arquivo": "BM8977",
+   "descricao": "VS8977BCL VASO DE VIDRO 2300ML",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "VASOS DE VIDRO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM8977.jpg"
   },
   {
    "sku": "BM8999",
@@ -3399,6 +3819,17 @@
    "imagem": "images/BM900.jpg"
   },
   {
+   "sku": "BM9000",
+   "sku_arquivo": "BM9000",
+   "descricao": "BT9000BCL GARRAFA DE VIDRO 1 LITRO",
+   "qtd_por_caixa": 12,
+   "grupo": "",
+   "subgrupo": "JARRAS E GARRAFAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM9000.jpg"
+  },
+  {
    "sku": "BM9010",
    "sku_arquivo": "BM9010",
    "descricao": "GL9010GCL JOGO DE XICARA EM VIDRO 220ML C/6 PCS",
@@ -3421,6 +3852,17 @@
    "imagem": "images/BM9014.jpg"
   },
   {
+   "sku": "BM9015",
+   "sku_arquivo": "BM9015",
+   "descricao": "SG9015GCL JOGO DE XICARA EM VIDRO C/6PCS 260ML",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM9015.jpg"
+  },
+  {
    "sku": "BM9021AVU",
    "sku_arquivo": "BM9021AVU",
    "descricao": "MG9021BCL XICARA EM VIDRO 440ML",
@@ -3432,6 +3874,17 @@
    "imagem": "images/BM9021AVU.jpg"
   },
   {
+   "sku": "BM9023",
+   "sku_arquivo": "BM9023",
+   "descricao": "CP9023GCL JOGO DE XICARA EM VIDRO 240ML C/6PCS",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM9023.jpg"
+  },
+  {
    "sku": "BM9083",
    "sku_arquivo": "BM9083",
    "descricao": "SG9083GCL JOGO DE XICARA EM VIDRO 230ML C/6PCS",
@@ -3441,6 +3894,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM9083.jpg"
+  },
+  {
+   "sku": "BM9110",
+   "sku_arquivo": "BM9110",
+   "descricao": "CP9110GCL JOGO DE XICARA EM VIDRO 200ML C/6PCS",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM9110.jpg"
   },
   {
    "sku": "BM9112",
@@ -3476,6 +3940,39 @@
    "imagem": "images/BM9117.jpg"
   },
   {
+   "sku": "BM9126",
+   "sku_arquivo": "BM9126",
+   "descricao": "CP9126GCL SET DE XICARAS EM VIDRO C/6PCS 175ML",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM9126.jpg"
+  },
+  {
+   "sku": "BM9130",
+   "sku_arquivo": "BM9130",
+   "descricao": "SG9130GCL JOGO DE XICARA EM VIDRO C/6PCS 170ML",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM9130.jpg"
+  },
+  {
+   "sku": "BM9133",
+   "sku_arquivo": "BM9133",
+   "descricao": "SG9133GCL JOGO DE XICARA EM VIDRO 187ML C/6PCS",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM9133.jpg"
+  },
+  {
    "sku": "BM9137",
    "sku_arquivo": "BM9137",
    "descricao": "SG9137GCL JOGO DE XICARA EM VIDRO 175ML C/6PC",
@@ -3485,6 +3982,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM9137.jpg"
+  },
+  {
+   "sku": "BM9144",
+   "sku_arquivo": "BM9144",
+   "descricao": "SG9144GCL JOGO DE XICARA EM VIDRO 175ML C/6PCS",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM9144.jpg"
   },
   {
    "sku": "BM9162BCL",
@@ -3529,6 +4037,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM9302.jpg"
+  },
+  {
+   "sku": "BM9304",
+   "sku_arquivo": "BM9304",
+   "descricao": "CP9304GCL JOGO DE XICARA EM VIDRO C/6PCS 200ML",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM9304.jpg"
   },
   {
    "sku": "BM9907",
@@ -3825,17 +4344,6 @@
    "imagem": "images/F180502.jpg"
   },
   {
-   "sku": "F181007-1",
-   "sku_arquivo": "F181007-1",
-   "descricao": "F181007-1 VALVULA LUXO OURO ROSCA 28",
-   "qtd_por_caixa": 600,
-   "grupo": "",
-   "subgrupo": "VALVULAS E TAMPAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F181007-1.jpg"
-  },
-  {
    "sku": "F181611",
    "sku_arquivo": "F181611",
    "descricao": "F181611 TAMPA PLASTICA 5cm",
@@ -3915,6 +4423,17 @@
    "imagem": "images/F191929.jpg"
   },
   {
+   "sku": "F192108",
+   "sku_arquivo": "F192108",
+   "descricao": "F192108 BOMBA DE AR PARA INFLAR BIXIGA",
+   "qtd_por_caixa": 100,
+   "grupo": "",
+   "subgrupo": "UTILIDADES",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F192108.jpg"
+  },
+  {
    "sku": "F192714",
    "sku_arquivo": "F192714",
    "descricao": "F192714 VARETA BAMBOO DIFUSOR 20CM C/100 PCS",
@@ -3981,17 +4500,6 @@
    "imagem": "images/F193706.jpg"
   },
   {
-   "sku": "F193902",
-   "sku_arquivo": "F193902",
-   "descricao": "F193902 ENFEITE DECORATIVO EM VIDRO 12X4CM",
-   "qtd_por_caixa": 48,
-   "grupo": "",
-   "subgrupo": "CASTICAIS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F193902.jpg"
-  },
-  {
    "sku": "F193903",
    "sku_arquivo": "F193903",
    "descricao": "F193903 PORTAVELA DECORATIVO EM VIDRO 13CM",
@@ -4029,6 +4537,28 @@
    "imagem": "images/F194508.jpg"
   },
   {
+   "sku": "F195002",
+   "sku_arquivo": "F195002",
+   "descricao": "F195002 RECIPIENTE DECORATIVO EM VIDRO",
+   "qtd_por_caixa": 36,
+   "grupo": "",
+   "subgrupo": "PORTA RETRATO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F195002.jpg"
+  },
+  {
+   "sku": "F195003",
+   "sku_arquivo": "F195003",
+   "descricao": "F195003 RECIPIENTE DECORATIVO EM VIDRO",
+   "qtd_por_caixa": 36,
+   "grupo": "",
+   "subgrupo": "PORTA RETRATO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F195003.jpg"
+  },
+  {
    "sku": "F200115-2",
    "sku_arquivo": "F200115-2",
    "descricao": "F200115-2 TAMPA PRATA PLASTICA PARA DIFUSOR ROSCA 24",
@@ -4038,17 +4568,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F200115-2.jpg"
-  },
-  {
-   "sku": "F201201",
-   "sku_arquivo": "F201201",
-   "descricao": "F201201 VARETA DE FIBRA C/1000 20CM*0,3MM",
-   "qtd_por_caixa": 20,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F201201.jpg"
   },
   {
    "sku": "F201701",
@@ -4237,6 +4756,39 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F212624.jpg"
+  },
+  {
+   "sku": "F221701",
+   "sku_arquivo": "F221701",
+   "descricao": "F221701 VASO DE VIDRO 13X11CM",
+   "qtd_por_caixa": 24,
+   "grupo": "",
+   "subgrupo": "VASOS DE VIDRO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F221701.jpg"
+  },
+  {
+   "sku": "F221704",
+   "sku_arquivo": "F221704",
+   "descricao": "F221704 VASO DE VIDRO 15X6,5CM",
+   "qtd_por_caixa": 36,
+   "grupo": "",
+   "subgrupo": "VASOS DE VIDRO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F221704.jpg"
+  },
+  {
+   "sku": "F221705",
+   "sku_arquivo": "F221705",
+   "descricao": "F221705 VASO DE VIDRO 15X6,5CM",
+   "qtd_por_caixa": 36,
+   "grupo": "",
+   "subgrupo": "VASOS DE VIDRO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F221705.jpg"
   },
   {
    "sku": "F222110",
@@ -4751,6 +5303,17 @@
    "imagem": "images/F241219.jpg"
   },
   {
+   "sku": "F241226",
+   "sku_arquivo": "F241226",
+   "descricao": "F241226 RECIPIENTE DECORATIVO DE VIDRO 15ML",
+   "qtd_por_caixa": 420,
+   "grupo": "",
+   "subgrupo": "ESSENCIAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F241226.jpg"
+  },
+  {
    "sku": "F241303",
    "sku_arquivo": "F241303",
    "descricao": "F241303 VASO CERAMICO DECORATIVO 7,5X6CM",
@@ -4795,6 +5358,17 @@
    ],
    "em_promocao": true,
    "imagem": "images/F241309.jpg"
+  },
+  {
+   "sku": "F241403",
+   "sku_arquivo": "F241403",
+   "descricao": "F241403 RECIPIENTE PLASTICO COM VAPORIZADOR 300ML",
+   "qtd_por_caixa": 72,
+   "grupo": "",
+   "subgrupo": "ESSENCIAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F241403.jpg"
   },
   {
    "sku": "F241404",
@@ -4984,6 +5558,39 @@
    "imagem": "images/F243062.jpg"
   },
   {
+   "sku": "F243077",
+   "sku_arquivo": "F243077",
+   "descricao": "F243077 ARTIGO DECORATIVO DE VIDRO 5X5CM",
+   "qtd_por_caixa": 144,
+   "grupo": "",
+   "subgrupo": "CASTICAIS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F243077.jpg"
+  },
+  {
+   "sku": "F243078",
+   "sku_arquivo": "F243078",
+   "descricao": "F243078 ARTIGO DECORATIVO DE VIDRO 6X6CM",
+   "qtd_por_caixa": 96,
+   "grupo": "",
+   "subgrupo": "CASTICAIS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F243078.jpg"
+  },
+  {
+   "sku": "F243081",
+   "sku_arquivo": "F243081",
+   "descricao": "F243081 ARTIGO DECORATIVO DE VIDRO 12X12CM",
+   "qtd_por_caixa": 24,
+   "grupo": "",
+   "subgrupo": "CASTICAIS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F243081.jpg"
+  },
+  {
    "sku": "F250108",
    "sku_arquivo": "F250108",
    "descricao": "F250108 VALVULA PLASTICA PRETO",
@@ -5048,6 +5655,28 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F250827.jpg"
+  },
+  {
+   "sku": "F250846",
+   "sku_arquivo": "F250846",
+   "descricao": "F250846 VASO DE VIDRO 14X23CM",
+   "qtd_por_caixa": 16,
+   "grupo": "",
+   "subgrupo": "VASOS DE VIDRO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250846.jpg"
+  },
+  {
+   "sku": "F250848",
+   "sku_arquivo": "F250848",
+   "descricao": "F250848 VASO DE VIDRO 14X23CM",
+   "qtd_por_caixa": 16,
+   "grupo": "",
+   "subgrupo": "VASOS DE VIDRO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250848.jpg"
   },
   {
    "sku": "F250901",
@@ -5215,6 +5844,17 @@
    ],
    "em_promocao": true,
    "imagem": "images/F250936.jpg"
+  },
+  {
+   "sku": "F250938",
+   "sku_arquivo": "F250938",
+   "descricao": "F250938 RECIPIENTE DECORATIVO DE VIDRO 30ML",
+   "qtd_por_caixa": 240,
+   "grupo": "",
+   "subgrupo": "ESSENCIAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F250938.jpg"
   },
   {
    "sku": "F250939",
@@ -5437,6 +6077,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F251239.jpg"
+  },
+  {
+   "sku": "F251241",
+   "sku_arquivo": "F251241",
+   "descricao": "F251241 VALVULA PLASTICA 28/410",
+   "qtd_por_caixa": 1000,
+   "grupo": "",
+   "subgrupo": "VALVULAS E TAMPAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F251241.jpg"
   },
   {
    "sku": "F251251",
@@ -5696,6 +6347,17 @@
    "imagem": "images/F251619.jpg"
   },
   {
+   "sku": "F251620",
+   "sku_arquivo": "F251620",
+   "descricao": "F251620 BOMBONIERIE DE VIDRO",
+   "qtd_por_caixa": 36,
+   "grupo": "",
+   "subgrupo": "BOMBONIERIES",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F251620.jpg"
+  },
+  {
    "sku": "F251632",
    "sku_arquivo": "F251632",
    "descricao": "F251632 BANDEJA DE METAL ESPELHADA 25X17X4,5CM",
@@ -5771,17 +6433,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F251645.jpg"
-  },
-  {
-   "sku": "F251647",
-   "sku_arquivo": "F251647",
-   "descricao": "F251647 CAIXINHA DE METAL C/TAMPA C/VELA 70G SEM AROMA",
-   "qtd_por_caixa": 200,
-   "grupo": "",
-   "subgrupo": "VELAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F251647.jpg"
   },
   {
    "sku": "F251649",
@@ -6398,17 +7049,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F261929.jpg"
-  },
-  {
-   "sku": "F261933",
-   "sku_arquivo": "F261933",
-   "descricao": "F261933 PORTA VELA DE VIDRO 3.5X12.5X7.7CM",
-   "qtd_por_caixa": 48,
-   "grupo": "",
-   "subgrupo": "CASTICAIS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F261933.jpg"
   },
   {
    "sku": "F261936",
@@ -7090,6 +7730,61 @@
    "imagem": "images/F262175.jpg"
   },
   {
+   "sku": "F262216",
+   "sku_arquivo": "F262216",
+   "descricao": "F262216 JOGO DE TACA EM VIDRO C/6PCS 330ML",
+   "qtd_por_caixa": 8,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F262216.jpg"
+  },
+  {
+   "sku": "F262304",
+   "sku_arquivo": "F262304",
+   "descricao": "F262304 VASO DE VIDRO 14.5X23.5CM",
+   "qtd_por_caixa": 16,
+   "grupo": "",
+   "subgrupo": "VASOS DE VIDRO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F262304.jpg"
+  },
+  {
+   "sku": "F262306",
+   "sku_arquivo": "F262306",
+   "descricao": "F262306 VASO DE VIDRO 14.5X23.5CM",
+   "qtd_por_caixa": 16,
+   "grupo": "",
+   "subgrupo": "VASOS DE VIDRO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F262306.jpg"
+  },
+  {
+   "sku": "F262307",
+   "sku_arquivo": "F262307",
+   "descricao": "F262307 VASO DE VIDRO 6.5X15.5CM",
+   "qtd_por_caixa": 36,
+   "grupo": "",
+   "subgrupo": "VASOS DE VIDRO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F262307.jpg"
+  },
+  {
+   "sku": "F262308",
+   "sku_arquivo": "F262308",
+   "descricao": "F262308 PORTA VELA DE VIDRO 12X4.5CM",
+   "qtd_por_caixa": 48,
+   "grupo": "",
+   "subgrupo": "CASTICAIS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F262308.jpg"
+  },
+  {
    "sku": "FR190447",
    "sku_arquivo": "FR190447",
    "descricao": "JOGO DE CARTAS DE PAPEL PARA DIVERTIMENTO, EMBALADOS EM CAIXA UNITARIA DE PAPEL = FR190447",
@@ -7519,19 +8214,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/GF5291.jpg"
-  },
-  {
-   "sku": "GF5305",
-   "sku_arquivo": "GF5305",
-   "descricao": "GF5305/GF5309 RECIPIENTE DECORATIVO DE VIDRO 100ML",
-   "qtd_por_caixa": 120,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [
-    "PROMO GERAL"
-   ],
-   "em_promocao": true,
-   "imagem": "images/GF5305.jpg"
   },
   {
    "sku": "GF5308",
@@ -8141,17 +8823,6 @@
    "imagem": "images/GF5552.jpg"
   },
   {
-   "sku": "GF5556",
-   "sku_arquivo": "GF5556",
-   "descricao": "GF5556 ARTIGO DECORATIVO DE VIDRO 120ML ROSCA 28",
-   "qtd_por_caixa": 48,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/GF5556.jpg"
-  },
-  {
    "sku": "GF5569",
    "sku_arquivo": "GF5569",
    "descricao": "GF5569 RECIPIENTE DECORATIVO DE VIDRO 250ML ROSCA 28",
@@ -8590,17 +9261,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/GF5710.jpg"
-  },
-  {
-   "sku": "GF5711",
-   "sku_arquivo": "GF5711",
-   "descricao": "GF5711 RECIPIENTE DECORATIVO DE VIDRO 8ML",
-   "qtd_por_caixa": 420,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/GF5711.jpg"
   },
   {
    "sku": "GF5712",
@@ -9087,17 +9747,6 @@
    "imagem": "images/GF5787.jpg"
   },
   {
-   "sku": "GF5788",
-   "sku_arquivo": "GF5788",
-   "descricao": "GF5788 RECIPIENTE DE PLASTICO 38ML",
-   "qtd_por_caixa": 500,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/GF5788.jpg"
-  },
-  {
    "sku": "GF5790",
    "sku_arquivo": "GF5790",
    "descricao": "GF5790 PRENDEDOR DE PLASTICO C/4 UNID. 12X2.5CM",
@@ -9417,6 +10066,17 @@
    "imagem": "images/GF5822.jpg"
   },
   {
+   "sku": "GF5827",
+   "sku_arquivo": "GF5827",
+   "descricao": "GF5827 FRUTEIRA DE METAL E MADEIRA 28X6.5CM",
+   "qtd_por_caixa": 48,
+   "grupo": "",
+   "subgrupo": "UTILIDADES",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/GF5827.jpg"
+  },
+  {
    "sku": "IC7117GCL",
    "sku_arquivo": "IC7117GCL",
    "descricao": "IC7117GCL JOGO TACA EM VIDRO 300 ML C/6PCS",
@@ -9450,6 +10110,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/MG9021.jpg"
+  },
+  {
+   "sku": "PD1166GCL",
+   "sku_arquivo": "PD1166GCL",
+   "descricao": "PD1166GCL PETISQUEIRA EM VIDRO OVAL 30CM",
+   "qtd_por_caixa": 8,
+   "grupo": "",
+   "subgrupo": "PRATOS E PETISQUEIRAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/PD1166GCL.jpg"
   },
   {
    "sku": "TAMPA22PRATA",
