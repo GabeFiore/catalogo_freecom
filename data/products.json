@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-15T11:30:30-03:00",
- "arquivo_origem": "catalogo1512260922.xlsx",
- "total_produtos": 942,
+ "gerado_em": "2026-12-16T09:35:14-03:00",
+ "arquivo_origem": "catalogo1612260917.xlsx",
+ "total_produtos": 946,
  "produtos": [
   {
    "sku": "03SH8I01",
@@ -171,6 +171,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/2109088.jpg"
+  },
+  {
+   "sku": "2112340",
+   "sku_arquivo": "2112340",
+   "descricao": "2112340 VASO DE VIDRO DECORATIVO 10X15CM",
+   "qtd_por_caixa": 48,
+   "grupo": "",
+   "subgrupo": "VASOS DE VIDRO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/2112340.jpg"
   },
   {
    "sku": "2202139-1",
@@ -927,17 +938,6 @@
    "imagem": "images/2408473.jpg"
   },
   {
-   "sku": "2409084",
-   "sku_arquivo": "2409084",
-   "descricao": "2409084 FRASCO DE VIDRO PARA PERFUME 30ML",
-   "qtd_por_caixa": 176,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/2409084.jpg"
-  },
-  {
    "sku": "2409084(168)",
    "sku_arquivo": "2409084_168_",
    "descricao": "2409084(168) FRASCO DE VIDRO PARA PERFUME 30ML",
@@ -1412,6 +1412,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/2510577.jpg"
+  },
+  {
+   "sku": "2510578",
+   "sku_arquivo": "2510578",
+   "descricao": "2510578 VASO DE VIDRO 4.2X7.4X11CM",
+   "qtd_por_caixa": 105,
+   "grupo": "",
+   "subgrupo": "VASOS DE VIDRO",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/2510578.jpg"
   },
   {
    "sku": "2510579",
@@ -2256,6 +2267,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM0901.jpg"
+  },
+  {
+   "sku": "BM0955",
+   "sku_arquivo": "BM0955",
+   "descricao": "CP0955GCL JOGO DE XICARA EM VIDRO C/6PCS 145ML",
+   "qtd_por_caixa": 6,
+   "grupo": "",
+   "subgrupo": "COPOS XICARAS E TACAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/BM0955.jpg"
   },
   {
    "sku": "BM0966",
@@ -3270,7 +3292,7 @@
    "descricao": "BM7160 JOGO TACA DE SOBREMESA EM VIDRO 150ML C/6 PCS",
    "qtd_por_caixa": 4,
    "grupo": "",
-   "subgrupo": "COPOS XICARAS E TACAS",
+   "subgrupo": "BOWLS SALADEIRAS TRAVESSAS E MOLHEIRAS",
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/BM7160.jpg"
@@ -4440,7 +4462,7 @@
    "descricao": "F161019 ARTEFATO CERAMICO DECORATIVO 250ML",
    "qtd_por_caixa": 72,
    "grupo": "",
-   "subgrupo": "JARRAS E GARRAFAS",
+   "subgrupo": "UTILIDADES",
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F161019.jpg"
@@ -4451,7 +4473,7 @@
    "descricao": "F161021 CHALEIRA CERAMICA DECORATIVA 310ML",
    "qtd_por_caixa": 60,
    "grupo": "",
-   "subgrupo": "DECORACOES",
+   "subgrupo": "UTILIDADES",
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F161021.jpg"
@@ -4639,6 +4661,17 @@
    ],
    "em_promocao": true,
    "imagem": "images/F180502.jpg"
+  },
+  {
+   "sku": "F181007-1",
+   "sku_arquivo": "F181007-1",
+   "descricao": "F181007-1 VALVULA LUXO OURO ROSCA 28",
+   "qtd_por_caixa": 600,
+   "grupo": "",
+   "subgrupo": "VALVULAS E TAMPAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F181007-1.jpg"
   },
   {
    "sku": "F181611",
@@ -6321,6 +6354,17 @@
    "imagem": "images/F251212.jpg"
   },
   {
+   "sku": "F251214",
+   "sku_arquivo": "F251214",
+   "descricao": "F251214 VELA C/10 23G",
+   "qtd_por_caixa": 100,
+   "grupo": "",
+   "subgrupo": "VELAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F251214.jpg"
+  },
+  {
    "sku": "F251216",
    "sku_arquivo": "F251216",
    "descricao": "F251216 GARRAFA DE VIDRO 500ML",
@@ -6862,17 +6906,6 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F251669.jpg"
-  },
-  {
-   "sku": "F251672-CAP",
-   "sku_arquivo": "F251672-CAP",
-   "descricao": "F251672-CAP TAMPINHA DE MADEIRA",
-   "qtd_por_caixa": 420,
-   "grupo": "",
-   "subgrupo": "ESSENCIAS",
-   "promocoes": [],
-   "em_promocao": false,
-   "imagem": "images/F251672-CAP.jpg"
   },
   {
    "sku": "F251673",
@@ -8522,6 +8555,19 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/GF5291.jpg"
+  },
+  {
+   "sku": "GF5305",
+   "sku_arquivo": "GF5305",
+   "descricao": "GF5305/GF5309 RECIPIENTE DECORATIVO DE VIDRO 100ML",
+   "qtd_por_caixa": 120,
+   "grupo": "",
+   "subgrupo": "ESSENCIAS",
+   "promocoes": [
+    "PROMO GERAL"
+   ],
+   "em_promocao": true,
+   "imagem": "images/GF5305.jpg"
   },
   {
    "sku": "GF5308",
