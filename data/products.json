@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-16T09:35:14-03:00",
- "arquivo_origem": "catalogo1612260917.xlsx",
- "total_produtos": 946,
+ "gerado_em": "2026-12-17T15:32:18-03:00",
+ "arquivo_origem": "catalogo1712261506.xlsx",
+ "total_produtos": 948,
  "produtos": [
   {
    "sku": "03SH8I01",
@@ -4613,6 +4613,17 @@
    "imagem": "images/F172052.jpg"
   },
   {
+   "sku": "F172333",
+   "sku_arquivo": "F172333",
+   "descricao": "F172333 FLOR PLASTICA C/ URSINHO 36CM",
+   "qtd_por_caixa": 1200,
+   "grupo": "",
+   "subgrupo": "FLORES",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F172333.jpg"
+  },
+  {
    "sku": "F172333/1440",
    "sku_arquivo": "F172333_1440",
    "descricao": "F172333/1440 FLOR ARTIFICIAL EM TECIDO URSINHO 36CM",
@@ -6774,6 +6785,17 @@
    "promocoes": [],
    "em_promocao": false,
    "imagem": "images/F251645.jpg"
+  },
+  {
+   "sku": "F251647",
+   "sku_arquivo": "F251647",
+   "descricao": "F251647 CAIXINHA DE METAL C/TAMPA C/VELA 70G SEM AROMA",
+   "qtd_por_caixa": 200,
+   "grupo": "",
+   "subgrupo": "VELAS",
+   "promocoes": [],
+   "em_promocao": false,
+   "imagem": "images/F251647.jpg"
   },
   {
    "sku": "F251649",
